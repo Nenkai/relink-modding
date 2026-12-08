@@ -2,12 +2,13 @@
 icon: material/treasure-chest
 ---
 
-:material-lightbulb: Data Version: `2.0.2`
+:material-lightbulb: Data Version: `2.1.1`
 
 !!! note ":material-note: Notes/Observations"
 
     * **This is for Endless Ragnarok quests, for base game quests, head to [this page](quest_drop_rates.md)**
     * **If you are using this anywhere, give proper credits to Nenkai**
+    * **As of [2.1.1](https://relink-ragnarok.granbluefantasy.com/en/updates/433/), hashes have been added to summons.** This is because technically multiple of the same summons with different possibilities/traits exist. Make sure to match the summons using their hash on the [Summon Trait Chances page](summon_trait_chances.md).
 
 
 If you need to find a specific quest, ++ctrl+f++ and search by quest name.
@@ -271,21 +272,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Cyaegha I (30%)
-    - Nazarbonju II (15%)
-    - Ahriman I (25%)
-    - Scarmiglione II (10%)
-    - Silent Watcher I (15%)
-    - Mellose Clan I (5%)
+    - Cyaegha I (1BE16847) (30%)
+    - Nazarbonju II (2EA15D18) (15%)
+    - Ahriman I (634A379D) (25%)
+    - Scarmiglione II (326DC2DE) (10%)
+    - Silent Watcher I (B96CB87D) (15%)
+    - Mellose Clan I (DA0B6092) (5%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 50%
-    - Cyaegha I (10%)
-    - Nazarbonju II (40%)
-    - Ahriman I (9%)
-    - Scarmiglione II (25%)
-    - Silent Watcher I (6%)
-    - Mellose Clan I (10%)
+    - Cyaegha I (1BE16847) (10%)
+    - Nazarbonju II (2EA15D18) (40%)
+    - Ahriman I (634A379D) (9%)
+    - Scarmiglione II (326DC2DE) (25%)
+    - Silent Watcher I (B96CB87D) (6%)
+    - Mellose Clan I (DA0B6092) (10%)
 
     ```
 
@@ -415,23 +416,23 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Goblin Soldier I (35%)
-    - Goblin Warrior II (15%)
-    - Cruel Overseer I (8%)
-    - Goblin Gladiator I (25%)
-    - Storm-Mane Gatekeeper II (7%)
-    - Scarlet-Shell Butcher I (5%)
-    - Folcan Defense Corps I (5%)
+    - Goblin Soldier I (5F3337B6) (35%)
+    - Goblin Warrior II (FD5FB92B) (15%)
+    - Cruel Overseer I (99A68616) (8%)
+    - Goblin Gladiator I (3C381DCD) (25%)
+    - Storm-Mane Gatekeeper II (55815E99) (7%)
+    - Scarlet-Shell Butcher I (4D84581F) (5%)
+    - Folcan Defense Corps I (DDB21C31) (5%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 50%
-    - Goblin Soldier I (12%)
-    - Goblin Warrior II (25%)
-    - Cruel Overseer I (23%)
-    - Goblin Gladiator I (8%)
-    - Storm-Mane Gatekeeper II (14%)
-    - Scarlet-Shell Butcher I (12%)
-    - Folcan Defense Corps I (6%)
+    - Goblin Soldier I (5F3337B6) (12%)
+    - Goblin Warrior II (FD5FB92B) (25%)
+    - Cruel Overseer I (99A68616) (23%)
+    - Goblin Gladiator I (3C381DCD) (8%)
+    - Storm-Mane Gatekeeper II (55815E99) (14%)
+    - Scarlet-Shell Butcher I (4D84581F) (12%)
+    - Folcan Defense Corps I (DDB21C31) (6%)
 
     ```
 
@@ -556,21 +557,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Wee Pincer I (25%)
-    - Rock Golem II (13%)
-    - Fire Spirit I (24%)
-    - Water Spirit I (22%)
-    - Wee Pincer II (10%)
-    - Family Zathba I (6%)
+    - Wee Pincer I (9118453A) (25%)
+    - Rock Golem II (B79312A7) (13%)
+    - Fire Spirit I (C3E918F9) (24%)
+    - Water Spirit I (1CC0E0EF) (22%)
+    - Wee Pincer II (0525E77D) (10%)
+    - Family Zathba I (44A5CAB1) (6%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 50%
-    - Wee Pincer I (32%)
-    - Rock Golem II (28%)
-    - Fire Spirit I (10%)
-    - Water Spirit I (8%)
-    - Wee Pincer II (16%)
-    - Family Zathba I (6%)
+    - Wee Pincer I (9118453A) (32%)
+    - Rock Golem II (B79312A7) (28%)
+    - Fire Spirit I (C3E918F9) (10%)
+    - Water Spirit I (1CC0E0EF) (8%)
+    - Wee Pincer II (0525E77D) (16%)
+    - Family Zathba I (44A5CAB1) (6%)
 
     ```
 
@@ -700,21 +701,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Wyvern I (35%)
-    - Griffin II (12%)
-    - Hornbird I (28%)
-    - Obsidian Raptor II (8%)
-    - Elder Wyvern I (11%)
-    - Hope-Filled Skydwellers I (6%)
+    - Wyvern I (1B5DAEBD) (35%)
+    - Griffin II (F7F2D161) (12%)
+    - Hornbird I (2EACD79C) (28%)
+    - Obsidian Raptor II (C1CCBC3C) (8%)
+    - Elder Wyvern I (4B3D1768) (11%)
+    - Hope-Filled Skydwellers I (3C4F2B7D) (6%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 50%
-    - Wyvern I (18%)
-    - Griffin II (30%)
-    - Hornbird I (15%)
-    - Obsidian Raptor II (15%)
-    - Elder Wyvern I (16%)
-    - Hope-Filled Skydwellers I (6%)
+    - Wyvern I (1B5DAEBD) (18%)
+    - Griffin II (F7F2D161) (30%)
+    - Hornbird I (2EACD79C) (15%)
+    - Obsidian Raptor II (C1CCBC3C) (15%)
+    - Elder Wyvern I (4B3D1768) (16%)
+    - Hope-Filled Skydwellers I (3C4F2B7D) (6%)
 
     ```
 
@@ -987,21 +988,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Droita Mother I (30%)
-    - Mechanized Executioner II (18%)
-    - Droita Mother (Assault) I (12%)
-    - Flame Gyre I (19%)
-    - Aqua Gyre I (15%)
-    - Seedhollow Guardians I (6%)
+    - Droita Mother I (2E657B01) (30%)
+    - Mechanized Executioner II (8D7FDE58) (18%)
+    - Droita Mother (Assault) I (B3C2F3A4) (12%)
+    - Flame Gyre I (3DD9ECEE) (19%)
+    - Aqua Gyre I (852287BA) (15%)
+    - Seedhollow Guardians I (B4CF26C6) (6%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 50%
-    - Droita Mother I (18%)
-    - Mechanized Executioner II (37%)
-    - Droita Mother (Assault) I (27%)
-    - Flame Gyre I (8%)
-    - Aqua Gyre I (6%)
-    - Seedhollow Guardians I (4%)
+    - Droita Mother I (2E657B01) (18%)
+    - Mechanized Executioner II (8D7FDE58) (37%)
+    - Droita Mother (Assault) I (B3C2F3A4) (27%)
+    - Flame Gyre I (3DD9ECEE) (8%)
+    - Aqua Gyre I (852287BA) (6%)
+    - Seedhollow Guardians I (B4CF26C6) (4%)
 
     ```
 
@@ -1136,21 +1137,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Dark Gyre I (25%)
-    - Gerasene II (19%)
-    - Cobra I (23%)
-    - Timber Wolf I (18%)
-    - True Believers I (9%)
-    - Silver Wolf Corps I (6%)
+    - Dark Gyre I (59F8666F) (25%)
+    - Gerasene II (8E02E207) (19%)
+    - Cobra I (8B489804) (23%)
+    - Timber Wolf I (EBEB3DC0) (18%)
+    - True Believers I (B5449253) (9%)
+    - Silver Wolf Corps I (8C607D26) (6%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 50%
-    - Dark Gyre I (18%)
-    - Gerasene II (50%)
-    - Cobra I (12%)
-    - Timber Wolf I (9%)
-    - True Believers I (6%)
-    - Silver Wolf Corps I (5%)
+    - Dark Gyre I (59F8666F) (18%)
+    - Gerasene II (8E02E207) (50%)
+    - Cobra I (8B489804) (12%)
+    - Timber Wolf I (EBEB3DC0) (9%)
+    - True Believers I (B5449253) (6%)
+    - Silver Wolf Corps I (8C607D26) (5%)
 
     ```
 
@@ -1286,21 +1287,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Sand Reaper I (17%)
-    - Ballistic Ballista II (14%)
-    - Ominous Form I (29%)
-    - Light Gyre I (25%)
-    - Crew Alliance Rafale I (9%)
-    - Sword Veil Fellowship I (6%)
+    - Sand Reaper I (B360DD8D) (17%)
+    - Ballistic Ballista II (6EE91E7D) (14%)
+    - Ominous Form I (391C7857) (29%)
+    - Light Gyre I (30F63214) (25%)
+    - Crew Alliance Rafale I (A0C96959) (9%)
+    - Sword Veil Fellowship I (58AA9CAD) (6%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 50%
-    - Sand Reaper I (30%)
-    - Ballistic Ballista II (25%)
-    - Ominous Form I (15%)
-    - Light Gyre I (13%)
-    - Crew Alliance Rafale I (11%)
-    - Sword Veil Fellowship I (6%)
+    - Sand Reaper I (B360DD8D) (30%)
+    - Ballistic Ballista II (6EE91E7D) (25%)
+    - Ominous Form I (391C7857) (15%)
+    - Light Gyre I (30F63214) (13%)
+    - Crew Alliance Rafale I (A0C96959) (11%)
+    - Sword Veil Fellowship I (58AA9CAD) (6%)
 
     ```
 
@@ -1450,23 +1451,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Silverslime II (34%)
-    - Goldslime II (28%)
-    - Wheel of Fate I (25%)
-    - Ancient Dragon II (13%)
+    - Silverslime II (0D94B89F) (34%)
+    - Goldslime II (316641A4) (28%)
+    - Wheel of Fate I (7E853E16) (25%)
+    - Ancient Dragon II (38348E1E) (13%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 50%
-    - Silverslime II (26%)
-    - Goldslime II (24%)
-    - Wheel of Fate I (25%)
-    - Ancient Dragon II (25%)
+    - Silverslime II (0D94B89F) (26%)
+    - Goldslime II (316641A4) (24%)
+    - Wheel of Fate I (7E853E16) (25%)
+    - Ancient Dragon II (38348E1E) (25%)
 
     ```
 
-    ---
-
-    ## Chaos+
+    ----
 
     ### Bestial Earth (409302)
 
@@ -1604,21 +1603,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Quakadile II (17%)
-    - Timber Wolf II (30%)
-    - Storm-Mane Gatekeeper II (12%)
-    - Goblin Soldier II (25%)
-    - Folcan Defense Corps II (10%)
-    - Quakadile III (6%)
+    - Quakadile II (7A46E50E) (17%)
+    - Timber Wolf II (EEEA2080) (30%)
+    - Storm-Mane Gatekeeper II (55815E99) (12%)
+    - Goblin Soldier II (61C79814) (25%)
+    - Folcan Defense Corps II (F1FC31C4) (10%)
+    - Quakadile III (A6BB6299) (6%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Quakadile II (30%)
-    - Timber Wolf II (14%)
-    - Storm-Mane Gatekeeper II (25%)
-    - Goblin Soldier II (10%)
-    - Folcan Defense Corps II (8%)
-    - Quakadile III (13%)
+    - Quakadile II (7A46E50E) (30%)
+    - Timber Wolf II (EEEA2080) (14%)
+    - Storm-Mane Gatekeeper II (55815E99) (25%)
+    - Goblin Soldier II (61C79814) (10%)
+    - Folcan Defense Corps II (F1FC31C4) (8%)
+    - Quakadile III (A6BB6299) (13%)
 
     ```
 
@@ -1832,19 +1831,19 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Blizzadile II (17%)
-    - Silent Watcher II (35%)
-    - Water Spirit II (30%)
-    - True Believers II (11%)
-    - Blizzadile III (7%)
+    - Blizzadile II (03C95420) (17%)
+    - Silent Watcher II (7E8A659A) (35%)
+    - Water Spirit II (9360B2B5) (30%)
+    - True Believers II (CE8E0B79) (11%)
+    - Blizzadile III (99CF3E05) (7%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Blizzadile II (35%)
-    - Silent Watcher II (20%)
-    - Water Spirit II (16%)
-    - True Believers II (9%)
-    - Blizzadile III (20%)
+    - Blizzadile II (03C95420) (35%)
+    - Silent Watcher II (7E8A659A) (20%)
+    - Water Spirit II (9360B2B5) (16%)
+    - True Believers II (CE8E0B79) (9%)
+    - Blizzadile III (99CF3E05) (20%)
 
     ```
 
@@ -1987,19 +1986,19 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Infernadile II (20%)
-    - Elder Wyvern II (18%)
-    - Fire Spirit II (37%)
-    - Silver Wolf Corps II (13%)
-    - Infernadile III (12%)
+    - Infernadile II (0B366AD9) (20%)
+    - Elder Wyvern II (AA2BBDBF) (18%)
+    - Fire Spirit II (D751D8D2) (37%)
+    - Silver Wolf Corps II (514CF53B) (13%)
+    - Infernadile III (1B6A4024) (12%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Infernadile II (35%)
-    - Elder Wyvern II (21%)
-    - Fire Spirit II (18%)
-    - Silver Wolf Corps II (10%)
-    - Infernadile III (16%)
+    - Infernadile II (0B366AD9) (35%)
+    - Elder Wyvern II (AA2BBDBF) (21%)
+    - Fire Spirit II (D751D8D2) (18%)
+    - Silver Wolf Corps II (514CF53B) (10%)
+    - Infernadile III (1B6A4024) (16%)
 
     ```
 
@@ -2135,21 +2134,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Furycane II (15%)
-    - Hornbird II (32%)
-    - Obsidian Raptor II (11%)
-    - Wyvern II (25%)
-    - Hope-Filled Skydwellers II (10%)
-    - Furycane III (7%)
+    - Furycane II (E51CE5B0) (15%)
+    - Hornbird II (735DD55B) (32%)
+    - Obsidian Raptor II (C1CCBC3C) (11%)
+    - Wyvern II (9BC09751) (25%)
+    - Hope-Filled Skydwellers II (67A73702) (10%)
+    - Furycane III (52B14B66) (7%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Furycane II (27%)
-    - Hornbird II (16%)
-    - Obsidian Raptor II (22%)
-    - Wyvern II (12%)
-    - Hope-Filled Skydwellers II (12%)
-    - Furycane III (11%)
+    - Furycane II (E51CE5B0) (27%)
+    - Hornbird II (735DD55B) (16%)
+    - Obsidian Raptor II (C1CCBC3C) (22%)
+    - Wyvern II (9BC09751) (12%)
+    - Hope-Filled Skydwellers II (67A73702) (12%)
+    - Furycane III (52B14B66) (11%)
 
     ```
 
@@ -2285,21 +2284,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Managarmr II (15%)
-    - Aqua Gyre II (32%)
-    - Scarmiglione II (12%)
-    - Cyaegha II (27%)
-    - Mellose Clan II (7%)
-    - Managarmr III (7%)
+    - Managarmr II (D5536AE8) (15%)
+    - Aqua Gyre II (A40E64F4) (32%)
+    - Scarmiglione II (326DC2DE) (12%)
+    - Cyaegha II (EF554891) (27%)
+    - Mellose Clan II (36CB5052) (7%)
+    - Managarmr III (DBD2F84E) (7%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Managarmr II (27%)
-    - Aqua Gyre II (18%)
-    - Scarmiglione II (23%)
-    - Cyaegha II (12%)
-    - Mellose Clan II (7%)
-    - Managarmr III (13%)
+    - Managarmr II (D5536AE8) (27%)
+    - Aqua Gyre II (A40E64F4) (18%)
+    - Scarmiglione II (326DC2DE) (23%)
+    - Cyaegha II (EF554891) (12%)
+    - Mellose Clan II (36CB5052) (7%)
+    - Managarmr III (DBD2F84E) (13%)
 
     ```
 
@@ -2435,19 +2434,19 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Vulkan Bolla II (18%)
-    - Flame Gyre II (36%)
-    - Ahriman II (27%)
-    - Sword Veil Fellowship II (12%)
-    - Vulkan Bolla III (7%)
+    - Vulkan Bolla II (65E658D9) (18%)
+    - Flame Gyre II (4A65C97D) (36%)
+    - Ahriman II (6B514309) (27%)
+    - Sword Veil Fellowship II (42465367) (12%)
+    - Vulkan Bolla III (6F6BBBE0) (7%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Vulkan Bolla II (35%)
-    - Flame Gyre II (23%)
-    - Ahriman II (20%)
-    - Sword Veil Fellowship II (10%)
-    - Vulkan Bolla III (12%)
+    - Vulkan Bolla II (65E658D9) (35%)
+    - Flame Gyre II (4A65C97D) (23%)
+    - Ahriman II (6B514309) (20%)
+    - Sword Veil Fellowship II (42465367) (10%)
+    - Vulkan Bolla III (6F6BBBE0) (12%)
 
     ```
 
@@ -2749,19 +2748,19 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Gerasene II (25%)
-    - Droita Mother II (23%)
-    - Ominous Form II (20%)
-    - Seedhollow Guardians II (17%)
-    - Gerasene III (15%)
+    - Gerasene II (8E02E207) (25%)
+    - Droita Mother II (5365294F) (23%)
+    - Ominous Form II (551DC320) (20%)
+    - Seedhollow Guardians II (1B9DE0FA) (17%)
+    - Gerasene III (0EE2670A) (15%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Gerasene II (25%)
-    - Droita Mother II (23%)
-    - Ominous Form II (20%)
-    - Seedhollow Guardians II (17%)
-    - Gerasene III (15%)
+    - Gerasene II (8E02E207) (25%)
+    - Droita Mother II (5365294F) (23%)
+    - Ominous Form II (551DC320) (20%)
+    - Seedhollow Guardians II (1B9DE0FA) (17%)
+    - Gerasene III (0EE2670A) (15%)
 
     ```
 
@@ -2920,21 +2919,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Vrazarek Firewyrm II (23%)
-    - Elusious Windwyrm II (21%)
-    - Light Gyre II (18%)
-    - Family Zathba II (16%)
-    - Vrazarek Firewyrm III (12%)
-    - Elusious Windwyrm III (10%)
+    - Vrazarek Firewyrm II (1E6543A3) (23%)
+    - Elusious Windwyrm II (FF513849) (21%)
+    - Light Gyre II (4F484BBB) (18%)
+    - Family Zathba II (F32AA7A7) (16%)
+    - Vrazarek Firewyrm III (F2BE819E) (12%)
+    - Elusious Windwyrm III (FC8A2ECB) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Vrazarek Firewyrm II (23%)
-    - Elusious Windwyrm II (21%)
-    - Light Gyre II (18%)
-    - Family Zathba II (16%)
-    - Vrazarek Firewyrm III (12%)
-    - Elusious Windwyrm III (10%)
+    - Vrazarek Firewyrm II (1E6543A3) (23%)
+    - Elusious Windwyrm II (FF513849) (21%)
+    - Light Gyre II (4F484BBB) (18%)
+    - Family Zathba II (F32AA7A7) (16%)
+    - Vrazarek Firewyrm III (F2BE819E) (12%)
+    - Elusious Windwyrm III (FC8A2ECB) (10%)
 
     ```
 
@@ -3093,21 +3092,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Wilinus Icewyrm II (23%)
-    - Corvell Earthwyrm II (21%)
-    - Dark Gyre II (18%)
-    - Crew Alliance Rafale II (16%)
-    - Wilinus Icewyrm III (12%)
-    - Corvell Earthwyrm III (10%)
+    - Wilinus Icewyrm II (26E7CCB1) (23%)
+    - Corvell Earthwyrm II (4FD78AF8) (21%)
+    - Dark Gyre II (2E3CE3D9) (18%)
+    - Crew Alliance Rafale II (513D05CC) (16%)
+    - Wilinus Icewyrm III (B960D2BB) (12%)
+    - Corvell Earthwyrm III (3BAD1134) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Wilinus Icewyrm II (23%)
-    - Corvell Earthwyrm II (21%)
-    - Dark Gyre II (18%)
-    - Crew Alliance Rafale II (16%)
-    - Wilinus Icewyrm III (12%)
-    - Corvell Earthwyrm III (10%)
+    - Wilinus Icewyrm II (26E7CCB1) (23%)
+    - Corvell Earthwyrm II (4FD78AF8) (21%)
+    - Dark Gyre II (2E3CE3D9) (18%)
+    - Crew Alliance Rafale II (513D05CC) (16%)
+    - Wilinus Icewyrm III (B960D2BB) (12%)
+    - Corvell Earthwyrm III (3BAD1134) (10%)
 
     ```
 
@@ -3244,19 +3243,19 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Rock Golem II (25%)
-    - Goblin Gladiator II (23%)
-    - Cobra II (20%)
-    - Sand Reaper II (17%)
-    - Rock Golem III (15%)
+    - Rock Golem II (B79312A7) (25%)
+    - Goblin Gladiator II (F501285C) (23%)
+    - Cobra II (9235FB9F) (20%)
+    - Sand Reaper II (E7F607DC) (17%)
+    - Rock Golem III (8CF23B58) (15%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Rock Golem II (25%)
-    - Goblin Gladiator II (23%)
-    - Cobra II (20%)
-    - Sand Reaper II (17%)
-    - Rock Golem III (15%)
+    - Rock Golem II (B79312A7) (25%)
+    - Goblin Gladiator II (F501285C) (23%)
+    - Cobra II (9235FB9F) (20%)
+    - Sand Reaper II (E7F607DC) (17%)
+    - Rock Golem III (8CF23B58) (15%)
 
     ```
 
@@ -3409,25 +3408,23 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Wheel of Fate II (24%)
-    - Vrazarek Firewyrm III (19%)
-    - Elusious Windwyrm III (19%)
-    - Wilinus Icewyrm III (19%)
-    - Corvell Earthwyrm III (19%)
+    - Wheel of Fate II (E24B4807) (24%)
+    - Vrazarek Firewyrm III (F2BE819E) (19%)
+    - Elusious Windwyrm III (FC8A2ECB) (19%)
+    - Wilinus Icewyrm III (B960D2BB) (19%)
+    - Corvell Earthwyrm III (3BAD1134) (19%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 70%
-    - Wheel of Fate II (24%)
-    - Vrazarek Firewyrm III (19%)
-    - Elusious Windwyrm III (19%)
-    - Wilinus Icewyrm III (19%)
-    - Corvell Earthwyrm III (19%)
+    - Wheel of Fate II (E24B4807) (24%)
+    - Vrazarek Firewyrm III (F2BE819E) (19%)
+    - Elusious Windwyrm III (FC8A2ECB) (19%)
+    - Wilinus Icewyrm III (B960D2BB) (19%)
+    - Corvell Earthwyrm III (3BAD1134) (19%)
 
     ```
 
-    ---
-
-    ## Chaos++
+    ----
 
     ### Lightning Strikes Twice (40A305)
 
@@ -3571,21 +3568,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Radis Whitewyrm II (23%)
-    - Scarlet-Shell Butcher II (21%)
-    - Timber Wolf II (18%)
-    - Silverslime III (16%)
-    - Radis Whitewyrm III (12%)
-    - Folcan Defense Corps III (10%)
+    - Radis Whitewyrm II (666947C2) (23%)
+    - Scarlet-Shell Butcher II (897FFAF0) (21%)
+    - Timber Wolf II (EEEA2080) (18%)
+    - Silverslime III (E528E76F) (16%)
+    - Radis Whitewyrm III (9384A5D3) (12%)
+    - Folcan Defense Corps III (7E154422) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Radis Whitewyrm II (23%)
-    - Scarlet-Shell Butcher II (21%)
-    - Timber Wolf II (18%)
-    - Silverslime III (16%)
-    - Radis Whitewyrm III (12%)
-    - Folcan Defense Corps III (10%)
+    - Radis Whitewyrm II (666947C2) (23%)
+    - Scarlet-Shell Butcher II (897FFAF0) (21%)
+    - Timber Wolf II (EEEA2080) (18%)
+    - Silverslime III (E528E76F) (16%)
+    - Radis Whitewyrm III (9384A5D3) (12%)
+    - Folcan Defense Corps III (7E154422) (10%)
 
     ```
 
@@ -3736,21 +3733,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Ballistic Ballista III (23%)
-    - Droita Mother (Assault) II (21%)
-    - Hornbird II (18%)
-    - Scarmiglione III (16%)
-    - Mellose Clan III (12%)
-    - Blizzadile III (10%)
+    - Ballistic Ballista III (847CF372) (23%)
+    - Droita Mother (Assault) II (AE52556D) (21%)
+    - Hornbird II (735DD55B) (18%)
+    - Scarmiglione III (16BA3B8A) (16%)
+    - Mellose Clan III (6368A53D) (12%)
+    - Blizzadile III (99CF3E05) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Ballistic Ballista III (23%)
-    - Droita Mother (Assault) II (21%)
-    - Hornbird II (18%)
-    - Scarmiglione III (16%)
-    - Mellose Clan III (12%)
-    - Blizzadile III (10%)
+    - Ballistic Ballista III (847CF372) (23%)
+    - Droita Mother (Assault) II (AE52556D) (21%)
+    - Hornbird II (735DD55B) (18%)
+    - Scarmiglione III (16BA3B8A) (16%)
+    - Mellose Clan III (6368A53D) (12%)
+    - Blizzadile III (99CF3E05) (10%)
 
     ```
 
@@ -3986,27 +3983,27 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Rock Golem III (23%)
-    - Aqua Gyre II (21%)
-    - Wyvern II (18%)
-    - Ruby Golem (16%)
-    - Hope-Filled Skydwellers III (12%)
-    - Quakadile III (10%)
+    - Rock Golem III (8CF23B58) (23%)
+    - Aqua Gyre II (A40E64F4) (21%)
+    - Wyvern II (9BC09751) (18%)
+    - Ruby Golem (52E21E37) (16%)
+    - Hope-Filled Skydwellers III (15ED6D77) (12%)
+    - Quakadile III (A6BB6299) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Rock Golem III (23%)
-    - Aqua Gyre II (21%)
-    - Wyvern II (18%)
-    - Ruby Golem (16%)
-    - Hope-Filled Skydwellers III (12%)
-    - Quakadile III (10%)
+    - Rock Golem III (8CF23B58) (23%)
+    - Aqua Gyre II (A40E64F4) (21%)
+    - Wyvern II (9BC09751) (18%)
+    - Ruby Golem (52E21E37) (16%)
+    - Hope-Filled Skydwellers III (15ED6D77) (12%)
+    - Quakadile III (A6BB6299) (10%)
 
     ```
 
     ----
 
-    ### Survival of the Fittest (40A302)
+        ### Survival of the Fittest (40A302)
 
     ```
     First Clear Rewards:
@@ -4318,21 +4315,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Evyl Blackwyrm II (23%)
-    - Cruel Overseer II (21%)
-    - Elder Wyvern II (18%)
-    - Obsidian Raptor III (16%)
-    - Evyl Blackwyrm III (12%)
-    - Seedhollow Guardians III (10%)
+    - Evyl Blackwyrm II (2517C481) (23%)
+    - Cruel Overseer II (31EE9BA5) (21%)
+    - Elder Wyvern II (AA2BBDBF) (18%)
+    - Obsidian Raptor III (D4AC8684) (16%)
+    - Evyl Blackwyrm III (8DB272E5) (12%)
+    - Seedhollow Guardians III (A4F63A8F) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Evyl Blackwyrm II (23%)
-    - Cruel Overseer II (21%)
-    - Elder Wyvern II (18%)
-    - Obsidian Raptor III (16%)
-    - Evyl Blackwyrm III (12%)
-    - Seedhollow Guardians III (10%)
+    - Evyl Blackwyrm II (2517C481) (23%)
+    - Cruel Overseer II (31EE9BA5) (21%)
+    - Elder Wyvern II (AA2BBDBF) (18%)
+    - Obsidian Raptor III (D4AC8684) (16%)
+    - Evyl Blackwyrm III (8DB272E5) (12%)
+    - Seedhollow Guardians III (A4F63A8F) (10%)
 
     ```
 
@@ -4473,26 +4470,26 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Ennugi II (23%)
-    - Flame Gyre II (21%)
-    - Silent Watcher II (18%)
-    - Behemoth III (16%)
-    - Ennugi III (12%)
-    - Silver Wolf Corps III (10%)
+    - Ennugi II (AC20C821) (23%)
+    - Flame Gyre II (4A65C97D) (21%)
+    - Silent Watcher II (7E8A659A) (18%)
+    - Behemoth III (E4B7DCF9) (16%)
+    - Ennugi III (67C7E1FF) (12%)
+    - Silver Wolf Corps III (5CA9330A) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Ennugi II (23%)
-    - Flame Gyre II (21%)
-    - Silent Watcher II (18%)
-    - Behemoth III (16%)
-    - Ennugi III (12%)
-    - Silver Wolf Corps III (10%)
+    - Ennugi II (AC20C821) (23%)
+    - Flame Gyre II (4A65C97D) (21%)
+    - Silent Watcher II (7E8A659A) (18%)
+    - Behemoth III (E4B7DCF9) (16%)
+    - Ennugi III (67C7E1FF) (12%)
+    - Silver Wolf Corps III (5CA9330A) (10%)
 
     ```
 
     ----
-    
+
     ### Roar from the Heavens (40A320)
 
     ```
@@ -4657,21 +4654,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Ancient Dragon III (23%)
-    - Cyaegha II (21%)
-    - Ahriman II (18%)
-    - Infernadile III (16%)
-    - Crew Alliance Rafale III (12%)
-    - Goblin Warrior III (10%)
+    - Ancient Dragon III (CE0039D4) (23%)
+    - Cyaegha II (EF554891) (21%)
+    - Ahriman II (6B514309) (18%)
+    - Infernadile III (1B6A4024) (16%)
+    - Crew Alliance Rafale III (109E2271) (12%)
+    - Goblin Warrior III (C2F91A7F) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Ancient Dragon III (23%)
-    - Cyaegha II (21%)
-    - Ahriman II (18%)
-    - Infernadile III (16%)
-    - Crew Alliance Rafale III (12%)
-    - Goblin Warrior III (10%)
+    - Ancient Dragon III (CE0039D4) (23%)
+    - Cyaegha II (EF554891) (21%)
+    - Ahriman II (6B514309) (18%)
+    - Infernadile III (1B6A4024) (16%)
+    - Crew Alliance Rafale III (109E2271) (12%)
+    - Goblin Warrior III (C2F91A7F) (10%)
 
     ```
 
@@ -4820,21 +4817,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Pyet-A II (23%)
-    - Ominous Form II (21%)
-    - Light Gyre II (18%)
-    - Nazarbonju III (16%)
-    - Pyet-A III (12%)
-    - Family Zathba III (10%)
+    - Pyet-A II (BDD84E9A) (23%)
+    - Ominous Form II (551DC320) (21%)
+    - Light Gyre II (4F484BBB) (18%)
+    - Nazarbonju III (6262979B) (16%)
+    - Pyet-A III (A34BDECB) (12%)
+    - Family Zathba III (4C966E4F) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Pyet-A II (23%)
-    - Ominous Form II (21%)
-    - Light Gyre II (18%)
-    - Nazarbonju III (16%)
-    - Pyet-A III (12%)
-    - Family Zathba III (10%)
+    - Pyet-A II (BDD84E9A) (23%)
+    - Ominous Form II (551DC320) (21%)
+    - Light Gyre II (4F484BBB) (18%)
+    - Nazarbonju III (6262979B) (16%)
+    - Pyet-A III (A34BDECB) (12%)
+    - Family Zathba III (4C966E4F) (10%)
 
     ```
 
@@ -4965,21 +4962,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Mechanized Executioner III (23%)
-    - Droita Mother II (21%)
-    - Dark Gyre II (18%)
-    - Scarmiglione III (16%)
-    - True Believers III (12%)
-    - Rolan (10%)
+    - Mechanized Executioner III (045EFB5B) (15%)
+    - Droita Mother II (5365294F) (13%)
+    - Dark Gyre II (2E3CE3D9) (10%)
+    - Scarmiglione III (16BA3B8A) (8%)
+    - True Believers III (576310DF) (4%)
+    - Rolan (0F986ED9) (50%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Mechanized Executioner III (23%)
-    - Droita Mother II (21%)
-    - Dark Gyre II (18%)
-    - Scarmiglione III (16%)
-    - True Believers III (12%)
-    - Rolan (10%)
+    - Mechanized Executioner III (045EFB5B) (15%)
+    - Droita Mother II (5365294F) (13%)
+    - Dark Gyre II (2E3CE3D9) (10%)
+    - Scarmiglione III (16BA3B8A) (8%)
+    - True Believers III (576310DF) (4%)
+    - Rolan (0F986ED9) (50%)
 
     ```
 
@@ -5110,21 +5107,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Gerasene III (23%)
-    - Droita Mother (Assault) II (21%)
-    - Fire Spirit II (18%)
-    - Furycane Nihilla (16%)
-    - Sword Veil Fellowship III (12%)
-    - Furycane III (10%)
+    - Gerasene III (0EE2670A) (23%)
+    - Droita Mother (Assault) II (AE52556D) (21%)
+    - Fire Spirit II (D751D8D2) (18%)
+    - Furycane Nihilla (5C42D57C) (16%)
+    - Sword Veil Fellowship III (730395DC) (12%)
+    - Furycane III (52B14B66) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Gerasene III (23%)
-    - Droita Mother (Assault) II (21%)
-    - Fire Spirit II (18%)
-    - Furycane Nihilla (16%)
-    - Sword Veil Fellowship III (12%)
-    - Furycane III (10%)
+    - Gerasene III (0EE2670A) (23%)
+    - Droita Mother (Assault) II (AE52556D) (21%)
+    - Fire Spirit II (D751D8D2) (18%)
+    - Furycane Nihilla (5C42D57C) (16%)
+    - Sword Veil Fellowship III (730395DC) (12%)
+    - Furycane III (52B14B66) (10%)
 
     ```
 
@@ -5263,17 +5260,17 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Vulkan Bolla III (28%)
-    - Sand Reaper II (26%)
-    - Goblin Warrior III (24%)
-    - Vulkan Bolla Nihilla (22%)
+    - Vulkan Bolla III (6F6BBBE0) (28%)
+    - Sand Reaper II (E7F607DC) (26%)
+    - Goblin Warrior III (C2F91A7F) (24%)
+    - Vulkan Bolla Nihilla (AD15D880) (22%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Vulkan Bolla III (28%)
-    - Sand Reaper II (26%)
-    - Goblin Warrior III (24%)
-    - Vulkan Bolla Nihilla (22%)
+    - Vulkan Bolla III (6F6BBBE0) (28%)
+    - Sand Reaper II (E7F607DC) (26%)
+    - Goblin Warrior III (C2F91A7F) (24%)
+    - Vulkan Bolla Nihilla (AD15D880) (22%)
 
     ```
 
@@ -5409,17 +5406,17 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Storm-Mane Gatekeeper III (28%)
-    - Cobra II (26%)
-    - Beelzebub (24%)
-    - Silverslime III (22%)
+    - Storm-Mane Gatekeeper III (524D1660) (19%)
+    - Cobra II (9235FB9F) (17%)
+    - Beelzebub (A7EFF558) (50%)
+    - Silverslime III (E528E76F) (14%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Storm-Mane Gatekeeper III (28%)
-    - Cobra II (26%)
-    - Beelzebub (24%)
-    - Silverslime III (22%)
+    - Storm-Mane Gatekeeper III (524D1660) (19%)
+    - Cobra II (9235FB9F) (17%)
+    - Beelzebub (A7EFF558) (50%)
+    - Silverslime III (E528E76F) (14%)
 
     ```
 
@@ -5558,17 +5555,17 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Managarmr III (28%)
-    - Water Spirit II (26%)
-    - Lucilius (24%)
-    - Managarmr Nihilla (22%)
+    - Managarmr III (DBD2F84E) (19%)
+    - Water Spirit II (9360B2B5) (17%)
+    - Lucilius (6E5968FC) (50%)
+    - Managarmr Nihilla (099E1DD3) (14%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Managarmr III (28%)
-    - Water Spirit II (26%)
-    - Lucilius (24%)
-    - Managarmr Nihilla (22%)
+    - Managarmr III (DBD2F84E) (19%)
+    - Water Spirit II (9360B2B5) (17%)
+    - Lucilius (6E5968FC) (50%)
+    - Managarmr Nihilla (099E1DD3) (14%)
 
     ```
 
@@ -5704,19 +5701,19 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Goldslime III (24%)
-    - Griffin III (22%)
-    - Ballistic Ballista III (20%)
-    - Ancient Dragon III (18%)
-    - Blood-Dyed Rakshasa (16%)
+    - Goldslime III (439CDB88) (24%)
+    - Griffin III (BFAC23DC) (22%)
+    - Ballistic Ballista III (847CF372) (20%)
+    - Ancient Dragon III (CE0039D4) (18%)
+    - Blood-Dyed Rakshasa (A062EC06) (16%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Goldslime III (24%)
-    - Griffin III (22%)
-    - Ballistic Ballista III (20%)
-    - Ancient Dragon III (18%)
-    - Blood-Dyed Rakshasa (16%)
+    - Goldslime III (439CDB88) (24%)
+    - Griffin III (BFAC23DC) (22%)
+    - Ballistic Ballista III (847CF372) (20%)
+    - Ancient Dragon III (CE0039D4) (18%)
+    - Blood-Dyed Rakshasa (A062EC06) (16%)
 
     ```
 
@@ -5831,21 +5828,21 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Vrazarek Firewyrm III (16.67%)
-    - Wilinus Icewyrm III (16.67%)
-    - Corvell Earthwyrm III (16.67%)
-    - Elusious Windwyrm III (16.67%)
-    - Radis Whitewyrm III (16.66%)
-    - Evyl Blackwyrm III (16.66%)
+    - Vrazarek Firewyrm III (F2BE819E) (16.67%)
+    - Wilinus Icewyrm III (B960D2BB) (16.67%)
+    - Corvell Earthwyrm III (3BAD1134) (16.67%)
+    - Elusious Windwyrm III (FC8A2ECB) (16.67%)
+    - Radis Whitewyrm III (9384A5D3) (16.66%)
+    - Evyl Blackwyrm III (8DB272E5) (16.66%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Vrazarek Firewyrm III (16.67%)
-    - Wilinus Icewyrm III (16.67%)
-    - Corvell Earthwyrm III (16.67%)
-    - Elusious Windwyrm III (16.67%)
-    - Radis Whitewyrm III (16.66%)
-    - Evyl Blackwyrm III (16.66%)
+    - Vrazarek Firewyrm III (F2BE819E) (16.67%)
+    - Wilinus Icewyrm III (B960D2BB) (16.67%)
+    - Corvell Earthwyrm III (3BAD1134) (16.67%)
+    - Elusious Windwyrm III (FC8A2ECB) (16.67%)
+    - Radis Whitewyrm III (9384A5D3) (16.66%)
+    - Evyl Blackwyrm III (8DB272E5) (16.66%)
 
     ```
 
@@ -5980,17 +5977,17 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Gerasene III (30%)
-    - Scarmiglione III (27%)
-    - Behemoth III (23%)
-    - Ennugi III (20%)
+    - Gerasene III (0EE2670A) (30%)
+    - Scarmiglione III (16BA3B8A) (27%)
+    - Behemoth III (E4B7DCF9) (23%)
+    - Ennugi III (67C7E1FF) (20%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Gerasene III (30%)
-    - Scarmiglione III (27%)
-    - Behemoth III (23%)
-    - Ennugi III (20%)
+    - Gerasene III (0EE2670A) (30%)
+    - Scarmiglione III (16BA3B8A) (27%)
+    - Behemoth III (E4B7DCF9) (23%)
+    - Ennugi III (67C7E1FF) (20%)
 
     ```
 
@@ -6125,15 +6122,15 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Blood-Dyed Rakshasa (37%)
-    - Griffin III (34%)
-    - Obsidian Raptor III (29%)
+    - Blood-Dyed Rakshasa (A062EC06) (37%)
+    - Griffin III (BFAC23DC) (34%)
+    - Obsidian Raptor III (D4AC8684) (29%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Blood-Dyed Rakshasa (37%)
-    - Griffin III (34%)
-    - Obsidian Raptor III (29%)
+    - Blood-Dyed Rakshasa (A062EC06) (37%)
+    - Griffin III (BFAC23DC) (34%)
+    - Obsidian Raptor III (D4AC8684) (29%)
 
     ```
 
@@ -6268,13 +6265,13 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Furycane III (70%)
-    - Furycane Nihilla (30%)
+    - Furycane III (52B14B66) (70%)
+    - Furycane Nihilla (5C42D57C) (30%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Furycane III (70%)
-    - Furycane Nihilla (30%)
+    - Furycane III (52B14B66) (70%)
+    - Furycane Nihilla (5C42D57C) (30%)
 
     ```
 
@@ -6409,13 +6406,13 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Managarmr III (70%)
-    - Managarmr Nihilla (30%)
+    - Managarmr III (DBD2F84E) (70%)
+    - Managarmr Nihilla (099E1DD3) (30%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Managarmr III (70%)
-    - Managarmr Nihilla (30%)
+    - Managarmr III (DBD2F84E) (70%)
+    - Managarmr Nihilla (099E1DD3) (30%)
 
     ```
 
@@ -6564,17 +6561,17 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Vrazarek Firewyrm III (25%)
-    - Elusious Windwyrm III (25%)
-    - Wilinus Icewyrm III (25%)
-    - Corvell Earthwyrm III (25%)
+    - Vrazarek Firewyrm III (F2BE819E) (25%)
+    - Elusious Windwyrm III (FC8A2ECB) (25%)
+    - Wilinus Icewyrm III (B960D2BB) (25%)
+    - Corvell Earthwyrm III (3BAD1134) (25%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Vrazarek Firewyrm III (25%)
-    - Elusious Windwyrm III (25%)
-    - Wilinus Icewyrm III (25%)
-    - Corvell Earthwyrm III (25%)
+    - Vrazarek Firewyrm III (F2BE819E) (25%)
+    - Elusious Windwyrm III (FC8A2ECB) (25%)
+    - Wilinus Icewyrm III (B960D2BB) (25%)
+    - Corvell Earthwyrm III (3BAD1134) (25%)
 
     ```
 
@@ -6709,15 +6706,15 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Rock Golem III (40%)
-    - Storm-Mane Gatekeeper III (35%)
-    - Ruby Golem (25%)
+    - Rock Golem III (8CF23B58) (40%)
+    - Storm-Mane Gatekeeper III (524D1660) (35%)
+    - Ruby Golem (52E21E37) (25%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Rock Golem III (40%)
-    - Storm-Mane Gatekeeper III (35%)
-    - Ruby Golem (25%)
+    - Rock Golem III (8CF23B58) (40%)
+    - Storm-Mane Gatekeeper III (524D1660) (35%)
+    - Ruby Golem (52E21E37) (25%)
 
     ```
 
@@ -6852,13 +6849,13 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Pyet-A III (70%)
-    - Mechanized Executioner III (30%)
+    - Pyet-A III (A34BDECB) (70%)
+    - Mechanized Executioner III (045EFB5B) (30%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Pyet-A III (70%)
-    - Mechanized Executioner III (30%)
+    - Pyet-A III (A34BDECB) (70%)
+    - Mechanized Executioner III (045EFB5B) (30%)
 
     ```
 
@@ -6993,13 +6990,13 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Vulkan Bolla III (70%)
-    - Vulkan Bolla Nihilla (30%)
+    - Vulkan Bolla III (6F6BBBE0) (70%)
+    - Vulkan Bolla Nihilla (AD15D880) (30%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Vulkan Bolla III (70%)
-    - Vulkan Bolla Nihilla (30%)
+    - Vulkan Bolla III (6F6BBBE0) (70%)
+    - Vulkan Bolla Nihilla (AD15D880) (30%)
 
     ```
 
@@ -7134,21 +7131,19 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Quakadile III (33.33%)
-    - Blizzadile III (33.33%)
-    - Infernadile III (33.33%)
+    - Quakadile III (A6BB6299) (33.33%)
+    - Blizzadile III (99CF3E05) (33.33%)
+    - Infernadile III (1B6A4024) (33.33%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Quakadile III (33.33%)
-    - Blizzadile III (33.33%)
-    - Infernadile III (33.33%)
+    - Quakadile III (A6BB6299) (33.33%)
+    - Blizzadile III (99CF3E05) (33.33%)
+    - Infernadile III (1B6A4024) (33.33%)
 
     ```
 
-    ---
-
-    ## Defy Infinity
+    ----
 
     ### On the Threshold of The World (40B301)
 
@@ -7290,15 +7285,15 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Rolan (60%)
-    - Cat (30%)
-    - Wheel of Fate III (10%)
+    - Rolan (28685874) (60%)
+    - Cat (D62E130B) (30%)
+    - Wheel of Fate III (6AA2D611) (10%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Rolan (60%)
-    - Cat (30%)
-    - Wheel of Fate III (10%)
+    - Rolan (28685874) (60%)
+    - Cat (D62E130B) (30%)
+    - Wheel of Fate III (6AA2D611) (10%)
 
     ```
 
@@ -7443,13 +7438,13 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Beelzebub (70%)
-    - Goldslime III (30%)
+    - Beelzebub (A9DD5819) (70%)
+    - Goldslime III (211833B7) (30%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Beelzebub (70%)
-    - Goldslime III (30%)
+    - Beelzebub (A9DD5819) (70%)
+    - Goldslime III (211833B7) (30%)
 
     ```
 
@@ -7595,13 +7590,13 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Referee (70%)
-    - Lucilius (30%)
+    - Referee (2CAC4E75) (30%)
+    - Lucilius (5586721F) (70%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Referee (70%)
-    - Lucilius (30%)
+    - Referee (2CAC4E75) (30%)
+    - Lucilius (5586721F) (70%)
 
     ```
 
@@ -7746,15 +7741,15 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Ancient Dragon III (60%)
-    - Pyet-A III (30%)
-    - Lilith (10%)
+    - Ancient Dragon III (7A9DEB3D) (25%)
+    - Pyet-A III (3F572A17) (15%)
+    - Lilith (DCE27D2A) (60%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Ancient Dragon III (60%)
-    - Pyet-A III (30%)
-    - Lilith (10%)
+    - Ancient Dragon III (7A9DEB3D) (25%)
+    - Pyet-A III (3F572A17) (15%)
+    - Lilith (DCE27D2A) (60%)
 
     ```
 
@@ -7885,14 +7880,14 @@ If you need to find a specific quest, ++ctrl+f++ and search by quest name.
 
     🎁 Summon Clear Chest Rewards
     Chance: 100%
-    - Radis Whitewyrm III (40%)
-    - Evyl Blackwyrm III (40%)
-    - Wee Pincer III (20%)
+    - Radis Whitewyrm III (7A3E67C2) (40%)
+    - Evyl Blackwyrm III (F052977F) (40%)
+    - Wee Pincer III (C2DCA1EF) (20%)
 
     [3 ★★★☆☆ 🎁 (S Rank Chest Summon Rewards)]
     Chance: 100%
-    - Radis Whitewyrm III (40%)
-    - Evyl Blackwyrm III (40%)
-    - Wee Pincer III (20%)
+    - Radis Whitewyrm III (7A3E67C2) (40%)
+    - Evyl Blackwyrm III (F052977F) (40%)
+    - Wee Pincer III (C2DCA1EF) (20%)
 
     ```

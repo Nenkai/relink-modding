@@ -4,7 +4,7 @@ icon: material/crystal-ball
 
 # :material-crystal-ball: Summon Trait Chances
 
-:material-lightbulb: Data Version: `2.0.2`
+:material-lightbulb: Data Version: `2.1.1`
 
 This page documents all the available traits and their chances on summons.
 
@@ -19,7 +19,7 @@ This page documents all the available traits and their chances on summons.
 
     To navigate this more easily, ++ctrl+f++ and search by summon name or trait/bonus.
 
-    ### Rolan
+    ### Rolan (0F986ED9)
     ```
     [Main Traits]
     * War Elemental Lv15 (8.00%)
@@ -59,7 +59,47 @@ This page documents all the available traits and their chances on summons.
       - +45% (45.00%) / +50% (40.00%) / +55% (7.00%) / +60% (5.00%) / +75% (3.00%)
     ```
 
-    ### Lilith
+    ### Rolan (28685874)
+    ```
+    [Main Traits]
+    * War Elemental Lv15 (8.00%)
+    * Uplift (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Autorevive (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Quick Cooldown (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Drain (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Aegis (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Lilith (DFAB70B7)
     ```
     [Main Traits]
     * War Elemental Lv15 (8.00%)
@@ -99,7 +139,47 @@ This page documents all the available traits and their chances on summons.
       - +45% (45.00%) / +50% (40.00%) / +55% (7.00%) / +60% (5.00%) / +75% (3.00%)
     ```
 
-    ### Beelzebub
+    ### Lilith (DCE27D2A)
+    ```
+    [Main Traits]
+    * War Elemental Lv15 (8.00%)
+    * Uplift (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Potion Hoarder (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Tyranny (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Linked Together (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Improved Healing (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Beelzebub (A7EFF558)
     ```
     [Main Traits]
     * Spartan Echo Lv15 (8.00%)
@@ -139,7 +219,47 @@ This page documents all the available traits and their chances on summons.
       - +45% (45.00%) / +50% (40.00%) / +55% (7.00%) / +60% (5.00%) / +75% (3.00%)
     ```
 
-    ### Lucilius
+    ### Beelzebub (A9DD5819)
+    ```
+    [Main Traits]
+    * Spartan Echo Lv15 (8.00%)
+    * DMG Cap (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Supplementary DMG (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Drain (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Celestial Lumen (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Improved Guard (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Lucilius (6E5968FC)
     ```
     [Main Traits]
     * Berserker Echo Lv15 (8.00%)
@@ -179,7 +299,47 @@ This page documents all the available traits and their chances on summons.
       - +45% (45.00%) / +50% (40.00%) / +55% (7.00%) / +60% (5.00%) / +75% (3.00%)
     ```
 
-    ### Furycane I
+    ### Lucilius (5586721F)
+    ```
+    [Main Traits]
+    * Berserker Echo Lv15 (8.00%)
+    * Alpha (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Beta (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Gamma (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Tyranny (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Celestial Terra (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Furycane I (CA95CD8C)
     ```
     [Main Traits]
     * Divergence (20.00%)
@@ -218,7 +378,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Furycane II
+    ### Furycane II (E51CE5B0)
     ```
     [Main Traits]
     * Divergence (20.00%)
@@ -257,7 +417,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Furycane III
+    ### Furycane III (52B14B66)
     ```
     [Main Traits]
     * Divergence (20.00%)
@@ -296,7 +456,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Furycane Nihilla
+    ### Furycane Nihilla (5C42D57C)
     ```
     [Main Traits]
     * Potion Hoarder (20.00%)
@@ -335,7 +495,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Managarmr I
+    ### Managarmr I (5E29E993)
     ```
     [Main Traits]
     * Greater Aegis (20.00%)
@@ -374,7 +534,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Managarmr II
+    ### Managarmr II (D5536AE8)
     ```
     [Main Traits]
     * Greater Aegis (20.00%)
@@ -413,7 +573,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Managarmr III
+    ### Managarmr III (DBD2F84E)
     ```
     [Main Traits]
     * Greater Aegis (20.00%)
@@ -452,7 +612,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Managarmr Nihilla
+    ### Managarmr Nihilla (099E1DD3)
     ```
     [Main Traits]
     * Nimble Onslaught (20.00%)
@@ -491,7 +651,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Vulkan Bolla II
+    ### Vulkan Bolla II (65E658D9)
     ```
     [Main Traits]
     * Potion Hoarder (20.00%)
@@ -530,7 +690,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Vulkan Bolla III
+    ### Vulkan Bolla III (6F6BBBE0)
     ```
     [Main Traits]
     * Potion Hoarder (20.00%)
@@ -569,7 +729,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Vulkan Bolla Nihilla
+    ### Vulkan Bolla Nihilla (AD15D880)
     ```
     [Main Traits]
     * Guts (20.00%)
@@ -580,7 +740,7 @@ This page documents all the available traits and their chances on summons.
       - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
     * Celestial Ventus (20.00%)
       - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
-    * Celestial Nyx (20.00%)
+    * 0DE887A0 (20.00%)
       - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
 
     [Equip Bonuses]
@@ -608,7 +768,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Ancient Dragon II
+    ### Ancient Dragon II (38348E1E)
     ```
     [Main Traits]
     * Greater Aegis (20.00%)
@@ -647,7 +807,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Ancient Dragon III
+    ### Ancient Dragon III (CE0039D4)
     ```
     [Main Traits]
     * Auto Potion Lv15 (8.00%)
@@ -687,7 +847,47 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Vrazarek Firewyrm II
+    ### Ancient Dragon III (7A9DEB3D)
+    ```
+    [Main Traits]
+    * Auto Potion Lv15 (8.00%)
+    * Greater Aegis (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Guts (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Less Is More (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Drain (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * HP (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Vrazarek Firewyrm II (1E6543A3)
     ```
     [Main Traits]
     * DMG Cap (20.00%)
@@ -726,7 +926,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Vrazarek Firewyrm III
+    ### Vrazarek Firewyrm III (F2BE819E)
     ```
     [Main Traits]
     * Stout Heart Lv15 (8.00%)
@@ -766,7 +966,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Wilinus Icewyrm II
+    ### Wilinus Icewyrm II (26E7CCB1)
     ```
     [Main Traits]
     * Guts (20.00%)
@@ -805,7 +1005,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Wilinus Icewyrm III
+    ### Wilinus Icewyrm III (B960D2BB)
     ```
     [Main Traits]
     * Berserker Echo Lv15 (8.00%)
@@ -845,7 +1045,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Corvell Earthwyrm II
+    ### Corvell Earthwyrm II (4FD78AF8)
     ```
     [Main Traits]
     * Autorevive (20.00%)
@@ -856,7 +1056,7 @@ This page documents all the available traits and their chances on summons.
       - Lv7 (27.00%) / Lv8 (26.00%) / Lv9 (24.00%) / Lv10 (23.00%)
     * Celestial Terra (20.00%)
       - Lv7 (27.00%) / Lv8 (26.00%) / Lv9 (24.00%) / Lv10 (23.00%)
-    * Celestial Nyx (20.00%)
+    * 0DE887A0 (20.00%)
       - Lv7 (27.00%) / Lv8 (26.00%) / Lv9 (24.00%) / Lv10 (23.00%)
 
     [Equip Bonuses]
@@ -884,7 +1084,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Corvell Earthwyrm III
+    ### Corvell Earthwyrm III (3BAD1134)
     ```
     [Main Traits]
     * Potent Greens Lv15 (8.00%)
@@ -896,7 +1096,7 @@ This page documents all the available traits and their chances on summons.
       - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
     * Celestial Terra (18.40%)
       - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
-    * Celestial Nyx (18.40%)
+    * 0DE887A0 (18.40%)
       - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
 
     [Equip Bonuses]
@@ -924,7 +1124,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Elusious Windwyrm II
+    ### Elusious Windwyrm II (FF513849)
     ```
     [Main Traits]
     * Supplementary DMG (20.00%)
@@ -963,7 +1163,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Elusious Windwyrm III
+    ### Elusious Windwyrm III (FC8A2ECB)
     ```
     [Main Traits]
     * Natural Defenses Lv15 (8.00%)
@@ -1003,7 +1203,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Radis Whitewyrm II
+    ### Radis Whitewyrm II (666947C2)
     ```
     [Main Traits]
     * Stronghold (20.00%)
@@ -1042,7 +1242,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Radis Whitewyrm III
+    ### Radis Whitewyrm III (9384A5D3)
     ```
     [Main Traits]
     * Improved Dodge Lv15 (8.00%)
@@ -1082,7 +1282,47 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Evyl Blackwyrm I
+    ### Radis Whitewyrm III (7A3E67C2)
+    ```
+    [Main Traits]
+    * Improved Dodge Lv15 (8.00%)
+    * Stronghold (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Potion Hoarder (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Celestial Incendo (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Uplift (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Celestial Aqua (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Evyl Blackwyrm I (7F8364E5)
     ```
     [Main Traits]
     * Divergence (20.00%)
@@ -1121,7 +1361,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Evyl Blackwyrm II
+    ### Evyl Blackwyrm II (2517C481)
     ```
     [Main Traits]
     * Divergence (20.00%)
@@ -1160,7 +1400,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Evyl Blackwyrm III
+    ### Evyl Blackwyrm III (8DB272E5)
     ```
     [Main Traits]
     * Spartan Echo Lv15 (8.00%)
@@ -1200,7 +1440,47 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Lurker in the Dark
+    ### Evyl Blackwyrm III (F052977F)
+    ```
+    [Main Traits]
+    * Spartan Echo Lv15 (8.00%)
+    * Divergence (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Stronghold (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Celestial Incendo (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Slow Resistance (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Steel Nerves (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Lurker in the Dark (01B80951)
     ```
     [Main Traits]
     * Divergence (100.00%)
@@ -1231,7 +1511,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Goblin Warrior II
+    ### Goblin Warrior II (FD5FB92B)
     ```
     [Main Traits]
     * Greater Aegis (25.00%)
@@ -1268,7 +1548,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Goblin Warrior III
+    ### Goblin Warrior III (C2F91A7F)
     ```
     [Main Traits]
     * Greater Aegis (25.00%)
@@ -1305,7 +1585,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Storm-Mane Gatekeeper II
+    ### Storm-Mane Gatekeeper II (55815E99)
     ```
     [Main Traits]
     * Divergence (25.00%)
@@ -1342,7 +1622,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Storm-Mane Gatekeeper III
+    ### Storm-Mane Gatekeeper III (524D1660)
     ```
     [Main Traits]
     * Divergence (25.00%)
@@ -1379,7 +1659,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Blood-Dyed Rakshasa
+    ### Blood-Dyed Rakshasa (A062EC06)
     ```
     [Main Traits]
     * Greater Aegis (20.00%)
@@ -1418,7 +1698,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Quakadile II
+    ### Quakadile II (7A46E50E)
     ```
     [Main Traits]
     * Autorevive (20.00%)
@@ -1457,7 +1737,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Quakadile III
+    ### Quakadile III (A6BB6299)
     ```
     [Main Traits]
     * Autorevive (20.00%)
@@ -1496,7 +1776,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Blizzadile II
+    ### Blizzadile II (03C95420)
     ```
     [Main Traits]
     * Potion Hoarder (20.00%)
@@ -1535,7 +1815,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Blizzadile III
+    ### Blizzadile III (99CF3E05)
     ```
     [Main Traits]
     * Potion Hoarder (20.00%)
@@ -1574,7 +1854,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Infernadile II
+    ### Infernadile II (0B366AD9)
     ```
     [Main Traits]
     * Stronghold (20.00%)
@@ -1613,7 +1893,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Infernadile III
+    ### Infernadile III (1B6A4024)
     ```
     [Main Traits]
     * Stronghold (20.00%)
@@ -1652,7 +1932,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Gerasene II
+    ### Gerasene II (8E02E207)
     ```
     [Main Traits]
     * Guts (20.00%)
@@ -1691,7 +1971,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Gerasene III
+    ### Gerasene III (0EE2670A)
     ```
     [Main Traits]
     * Guts (20.00%)
@@ -1730,7 +2010,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Scarmiglione II
+    ### Scarmiglione II (326DC2DE)
     ```
     [Main Traits]
     * Uplift (20.00%)
@@ -1769,7 +2049,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Scarmiglione III
+    ### Scarmiglione III (16BA3B8A)
     ```
     [Main Traits]
     * Uplift (20.00%)
@@ -1808,7 +2088,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Nazarbonju II
+    ### Nazarbonju II (2EA15D18)
     ```
     [Main Traits]
     * Guts (25.00%)
@@ -1845,7 +2125,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Nazarbonju III
+    ### Nazarbonju III (6262979B)
     ```
     [Main Traits]
     * Guts (25.00%)
@@ -1882,7 +2162,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Rock Golem I
+    ### Rock Golem I (87C6C345)
     ```
     [Main Traits]
     * Autorevive (25.00%)
@@ -1919,7 +2199,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Rock Golem II
+    ### Rock Golem II (B79312A7)
     ```
     [Main Traits]
     * Autorevive (25.00%)
@@ -1956,7 +2236,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Rock Golem III
+    ### Rock Golem III (8CF23B58)
     ```
     [Main Traits]
     * Autorevive (25.00%)
@@ -1993,7 +2273,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Ruby Golem
+    ### Ruby Golem (52E21E37)
     ```
     [Main Traits]
     * Guts (20.00%)
@@ -2032,7 +2312,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Griffin II
+    ### Griffin II (F7F2D161)
     ```
     [Main Traits]
     * Uplift (25.00%)
@@ -2069,7 +2349,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Griffin III
+    ### Griffin III (BFAC23DC)
     ```
     [Main Traits]
     * Uplift (25.00%)
@@ -2106,7 +2386,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Obsidian Raptor II
+    ### Obsidian Raptor II (C1CCBC3C)
     ```
     [Main Traits]
     * Supplementary DMG (25.00%)
@@ -2143,7 +2423,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Obsidian Raptor III
+    ### Obsidian Raptor III (D4AC8684)
     ```
     [Main Traits]
     * Supplementary DMG (25.00%)
@@ -2180,7 +2460,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Mechanized Executioner II
+    ### Mechanized Executioner II (8D7FDE58)
     ```
     [Main Traits]
     * Nimble Onslaught (25.00%)
@@ -2217,7 +2497,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Mechanized Executioner III
+    ### Mechanized Executioner III (045EFB5B)
     ```
     [Main Traits]
     * Nimble Onslaught (25.00%)
@@ -2254,14 +2534,14 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Ballistic Ballista II
+    ### Ballistic Ballista II (6EE91E7D)
     ```
     [Main Traits]
     * DMG Cap (25.00%)
       - Lv7 (27.00%) / Lv8 (26.00%) / Lv9 (24.00%) / Lv10 (23.00%)
     * Aegis (25.00%)
       - Lv7 (27.00%) / Lv8 (26.00%) / Lv9 (24.00%) / Lv10 (23.00%)
-    * Celestial Nyx (25.00%)
+    * 0DE887A0 (25.00%)
       - Lv7 (27.00%) / Lv8 (26.00%) / Lv9 (24.00%) / Lv10 (23.00%)
     * Enmity (25.00%)
       - Lv7 (27.00%) / Lv8 (26.00%) / Lv9 (24.00%) / Lv10 (23.00%)
@@ -2291,14 +2571,14 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Ballistic Ballista III
+    ### Ballistic Ballista III (847CF372)
     ```
     [Main Traits]
     * DMG Cap (25.00%)
       - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
     * Aegis (25.00%)
       - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
-    * Celestial Nyx (25.00%)
+    * 0DE887A0 (25.00%)
       - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
     * Enmity (25.00%)
       - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
@@ -2328,7 +2608,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Albacore I
+    ### Albacore I (547E7DFC)
     ```
     [Main Traits]
     * Path to Mastery (33.33%)
@@ -2363,7 +2643,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Albacore II
+    ### Albacore II (F7EB57DD)
     ```
     [Main Traits]
     * Path to Mastery (33.33%)
@@ -2398,7 +2678,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Albacore III
+    ### Albacore III (B44A8A02)
     ```
     [Main Traits]
     * Natural Defenses Lv15 (8.00%)
@@ -2434,7 +2714,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Pyet-A II
+    ### Pyet-A II (BDD84E9A)
     ```
     [Main Traits]
     * Nimble Onslaught (20.00%)
@@ -2473,7 +2753,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Pyet-A III
+    ### Pyet-A III (A34BDECB)
     ```
     [Main Traits]
     * Improved Dodge Lv15 (8.00%)
@@ -2513,7 +2793,47 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Behemoth II
+    ### Pyet-A III (3F572A17)
+    ```
+    [Main Traits]
+    * Improved Dodge Lv15 (8.00%)
+    * Nimble Onslaught (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Stronghold (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Celestial Terra (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Autorevive (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Improved Guard (18.40%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Behemoth II (9D5C27DE)
     ```
     [Main Traits]
     * Supplementary DMG (20.00%)
@@ -2552,7 +2872,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Behemoth III
+    ### Behemoth III (E4B7DCF9)
     ```
     [Main Traits]
     * Stout Heart Lv15 (8.00%)
@@ -2592,7 +2912,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Ennugi II
+    ### Ennugi II (AC20C821)
     ```
     [Main Traits]
     * Divergence (20.00%)
@@ -2631,7 +2951,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Ennugi III
+    ### Ennugi III (67C7E1FF)
     ```
     [Main Traits]
     * Potent Greens Lv15 (8.00%)
@@ -2671,7 +2991,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Flame Gyre I
+    ### Flame Gyre I (3DD9ECEE)
     ```
     [Main Traits]
     * Celestial Incendo (33.33%)
@@ -2706,7 +3026,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Flame Gyre II
+    ### Flame Gyre II (4A65C97D)
     ```
     [Main Traits]
     * Celestial Incendo (33.33%)
@@ -2741,7 +3061,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Aqua Gyre I
+    ### Aqua Gyre I (852287BA)
     ```
     [Main Traits]
     * Stun Power (33.33%)
@@ -2776,7 +3096,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Aqua Gyre II
+    ### Aqua Gyre II (A40E64F4)
     ```
     [Main Traits]
     * Stun Power (33.33%)
@@ -2811,7 +3131,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Light Gyre I
+    ### Light Gyre I (30F63214)
     ```
     [Main Traits]
     * Linked Together (33.33%)
@@ -2846,7 +3166,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Light Gyre II
+    ### Light Gyre II (4F484BBB)
     ```
     [Main Traits]
     * Linked Together (33.33%)
@@ -2881,12 +3201,12 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Dark Gyre I
+    ### Dark Gyre I (59F8666F)
     ```
     [Main Traits]
     * Tyranny (33.33%)
       - Lv4 (35.00%) / Lv5 (33.00%) / Lv6 (32.00%)
-    * Celestial Nyx (33.33%)
+    * 0DE887A0 (33.33%)
       - Lv4 (35.00%) / Lv5 (33.00%) / Lv6 (32.00%)
     * Combo Booster (33.33%)
       - Lv4 (35.00%) / Lv5 (33.00%) / Lv6 (32.00%)
@@ -2916,12 +3236,12 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Dark Gyre II
+    ### Dark Gyre II (2E3CE3D9)
     ```
     [Main Traits]
     * Tyranny (33.33%)
       - Lv7 (27.00%) / Lv8 (26.00%) / Lv9 (24.00%) / Lv10 (23.00%)
-    * Celestial Nyx (33.33%)
+    * 0DE887A0 (33.33%)
       - Lv7 (27.00%) / Lv8 (26.00%) / Lv9 (24.00%) / Lv10 (23.00%)
     * Combo Booster (33.33%)
       - Lv7 (27.00%) / Lv8 (26.00%) / Lv9 (24.00%) / Lv10 (23.00%)
@@ -2951,7 +3271,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Timber Wolf I
+    ### Timber Wolf I (EBEB3DC0)
     ```
     [Main Traits]
     * Celestial Incendo (33.33%)
@@ -2986,7 +3306,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Timber Wolf II
+    ### Timber Wolf II (EEEA2080)
     ```
     [Main Traits]
     * Celestial Incendo (33.33%)
@@ -3021,7 +3341,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Hornbird I
+    ### Hornbird I (2EACD79C)
     ```
     [Main Traits]
     * Quick Charge (33.33%)
@@ -3056,7 +3376,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Hornbird II
+    ### Hornbird II (735DD55B)
     ```
     [Main Traits]
     * Quick Charge (33.33%)
@@ -3091,7 +3411,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Wee Pincer I
+    ### Wee Pincer I (9118453A)
     ```
     [Main Traits]
     * DMG Cap (33.33%)
@@ -3126,7 +3446,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Wee Pincer II
+    ### Wee Pincer II (0525E77D)
     ```
     [Main Traits]
     * DMG Cap (33.33%)
@@ -3161,7 +3481,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Wee Pincer III
+    ### Wee Pincer III (F28D0E35)
     ```
     [Main Traits]
     * Crabvestment Returns Lv15 (8.00%)
@@ -3197,7 +3517,43 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Fire Spirit I
+    ### Wee Pincer III (C2DCA1EF)
+    ```
+    [Main Traits]
+    * Crabvestment Returns Lv15 (8.00%)
+    * DMG Cap (30.67%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Cascade (30.67%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Steel Nerves (30.67%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Fire Spirit I (C3E918F9)
     ```
     [Main Traits]
     * Aegis (25.00%)
@@ -3234,7 +3590,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Fire Spirit II
+    ### Fire Spirit II (D751D8D2)
     ```
     [Main Traits]
     * Aegis (25.00%)
@@ -3271,7 +3627,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Water Spirit I
+    ### Water Spirit I (1CC0E0EF)
     ```
     [Main Traits]
     * Drain (25.00%)
@@ -3308,7 +3664,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Water Spirit II
+    ### Water Spirit II (9360B2B5)
     ```
     [Main Traits]
     * Drain (25.00%)
@@ -3345,7 +3701,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Silverslime II
+    ### Silverslime II (0D94B89F)
     ```
     [Main Traits]
     * Improved Dodge Lv15 (3.00%)
@@ -3381,7 +3737,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Silverslime III
+    ### Silverslime III (E528E76F)
     ```
     [Main Traits]
     * Improved Dodge Lv15 (8.00%)
@@ -3417,7 +3773,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Goldslime II
+    ### Goldslime II (316641A4)
     ```
     [Main Traits]
     * War Elemental Lv15 (3.00%)
@@ -3453,7 +3809,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Goldslime III
+    ### Goldslime III (439CDB88)
     ```
     [Main Traits]
     * War Elemental Lv15 (8.00%)
@@ -3489,7 +3845,43 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Cyaegha I
+    ### Goldslime III (211833B7)
+    ```
+    [Main Traits]
+    * War Elemental Lv15 (8.00%)
+    * Path to Mastery (30.67%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Rupie Tycoon (30.67%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Fast Learner (30.67%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Cyaegha I (1BE16847)
     ```
     [Main Traits]
     * Less Is More (25.00%)
@@ -3526,7 +3918,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Cyaegha II
+    ### Cyaegha II (EF554891)
     ```
     [Main Traits]
     * Less Is More (25.00%)
@@ -3563,7 +3955,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Silent Watcher I
+    ### Silent Watcher I (B96CB87D)
     ```
     [Main Traits]
     * Celestial Lumen (25.00%)
@@ -3600,7 +3992,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Silent Watcher II
+    ### Silent Watcher II (7E8A659A)
     ```
     [Main Traits]
     * Celestial Lumen (25.00%)
@@ -3637,7 +4029,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Ahriman I
+    ### Ahriman I (634A379D)
     ```
     [Main Traits]
     * Quick Charge (25.00%)
@@ -3674,7 +4066,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Ahriman II
+    ### Ahriman II (6B514309)
     ```
     [Main Traits]
     * Quick Charge (25.00%)
@@ -3711,7 +4103,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Cobra I
+    ### Cobra I (8B489804)
     ```
     [Main Traits]
     * Stun Power (33.33%)
@@ -3746,7 +4138,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Cobra II
+    ### Cobra II (9235FB9F)
     ```
     [Main Traits]
     * Stun Power (33.33%)
@@ -3781,7 +4173,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Sand Reaper I
+    ### Sand Reaper I (B360DD8D)
     ```
     [Main Traits]
     * Regen (25.00%)
@@ -3818,7 +4210,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Sand Reaper II
+    ### Sand Reaper II (E7F607DC)
     ```
     [Main Traits]
     * Regen (25.00%)
@@ -3855,7 +4247,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Wyvern I
+    ### Wyvern I (1B5DAEBD)
     ```
     [Main Traits]
     * Quick Charge (25.00%)
@@ -3892,7 +4284,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Wyvern II
+    ### Wyvern II (9BC09751)
     ```
     [Main Traits]
     * Quick Charge (25.00%)
@@ -3929,7 +4321,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Elder Wyvern I
+    ### Elder Wyvern I (4B3D1768)
     ```
     [Main Traits]
     * Cascade (25.00%)
@@ -3966,7 +4358,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Elder Wyvern II
+    ### Elder Wyvern II (AA2BBDBF)
     ```
     [Main Traits]
     * Cascade (25.00%)
@@ -4003,7 +4395,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Ominous Form I
+    ### Ominous Form I (391C7857)
     ```
     [Main Traits]
     * Regen (25.00%)
@@ -4040,7 +4432,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Ominous Form II
+    ### Ominous Form II (551DC320)
     ```
     [Main Traits]
     * Regen (25.00%)
@@ -4077,7 +4469,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Goblin Soldier I
+    ### Goblin Soldier I (5F3337B6)
     ```
     [Main Traits]
     * Linked Together (25.00%)
@@ -4114,7 +4506,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Goblin Soldier II
+    ### Goblin Soldier II (61C79814)
     ```
     [Main Traits]
     * Linked Together (25.00%)
@@ -4151,7 +4543,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Goblin Gladiator I
+    ### Goblin Gladiator I (3C381DCD)
     ```
     [Main Traits]
     * Life on the Line (25.00%)
@@ -4188,7 +4580,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Goblin Gladiator II
+    ### Goblin Gladiator II (F501285C)
     ```
     [Main Traits]
     * Life on the Line (25.00%)
@@ -4225,7 +4617,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Cruel Overseer I
+    ### Cruel Overseer I (99A68616)
     ```
     [Main Traits]
     * Celestial Lumen (33.33%)
@@ -4260,7 +4652,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Cruel Overseer II
+    ### Cruel Overseer II (31EE9BA5)
     ```
     [Main Traits]
     * Celestial Lumen (33.33%)
@@ -4295,7 +4687,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Scarlet-Shell Butcher I
+    ### Scarlet-Shell Butcher I (4D84581F)
     ```
     [Main Traits]
     * Glass Cannon (33.33%)
@@ -4330,7 +4722,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Scarlet-Shell Butcher II
+    ### Scarlet-Shell Butcher II (897FFAF0)
     ```
     [Main Traits]
     * Glass Cannon (33.33%)
@@ -4365,7 +4757,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Droita Mother I
+    ### Droita Mother I (2E657B01)
     ```
     [Main Traits]
     * Less Is More (25.00%)
@@ -4402,7 +4794,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Droita Mother II
+    ### Droita Mother II (5365294F)
     ```
     [Main Traits]
     * Less Is More (25.00%)
@@ -4439,7 +4831,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Droita Mother (Assault) I
+    ### Droita Mother (Assault) I (B3C2F3A4)
     ```
     [Main Traits]
     * Celestial Terra (25.00%)
@@ -4476,7 +4868,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Droita Mother (Assault) II
+    ### Droita Mother (Assault) II (AE52556D)
     ```
     [Main Traits]
     * Celestial Terra (25.00%)
@@ -4513,7 +4905,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Hope-Filled Skydwellers I
+    ### Hope-Filled Skydwellers I (3C4F2B7D)
     ```
     [Main Traits]
     * Regen (33.33%)
@@ -4548,7 +4940,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Hope-Filled Skydwellers II
+    ### Hope-Filled Skydwellers II (67A73702)
     ```
     [Main Traits]
     * Regen (33.33%)
@@ -4583,7 +4975,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Hope-Filled Skydwellers III
+    ### Hope-Filled Skydwellers III (15ED6D77)
     ```
     [Main Traits]
     * Regen (33.33%)
@@ -4618,7 +5010,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### True Believers I
+    ### True Believers I (B5449253)
     ```
     [Main Traits]
     * Less Is More (33.33%)
@@ -4653,7 +5045,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### True Believers II
+    ### True Believers II (CE8E0B79)
     ```
     [Main Traits]
     * Less Is More (33.33%)
@@ -4688,7 +5080,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### True Believers III
+    ### True Believers III (576310DF)
     ```
     [Main Traits]
     * Less Is More (33.33%)
@@ -4723,7 +5115,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Folcan Defense Corps I
+    ### Folcan Defense Corps I (DDB21C31)
     ```
     [Main Traits]
     * Drain (33.33%)
@@ -4758,7 +5150,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Folcan Defense Corps II
+    ### Folcan Defense Corps II (F1FC31C4)
     ```
     [Main Traits]
     * Drain (33.33%)
@@ -4793,7 +5185,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Folcan Defense Corps III
+    ### Folcan Defense Corps III (7E154422)
     ```
     [Main Traits]
     * Drain (33.33%)
@@ -4828,7 +5220,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Silver Wolf Corps I
+    ### Silver Wolf Corps I (8C607D26)
     ```
     [Main Traits]
     * Nimble Defense (33.33%)
@@ -4863,7 +5255,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Silver Wolf Corps II
+    ### Silver Wolf Corps II (514CF53B)
     ```
     [Main Traits]
     * Nimble Defense (33.33%)
@@ -4898,7 +5290,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Silver Wolf Corps III
+    ### Silver Wolf Corps III (5CA9330A)
     ```
     [Main Traits]
     * Nimble Defense (33.33%)
@@ -4933,7 +5325,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Family Zathba I
+    ### Family Zathba I (44A5CAB1)
     ```
     [Main Traits]
     * Quick Cooldown (33.33%)
@@ -4968,7 +5360,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Family Zathba II
+    ### Family Zathba II (F32AA7A7)
     ```
     [Main Traits]
     * Quick Cooldown (33.33%)
@@ -5003,7 +5395,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Family Zathba III
+    ### Family Zathba III (4C966E4F)
     ```
     [Main Traits]
     * Quick Cooldown (33.33%)
@@ -5038,7 +5430,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Seedhollow Guardians I
+    ### Seedhollow Guardians I (B4CF26C6)
     ```
     [Main Traits]
     * Fatebreaker (33.33%)
@@ -5073,7 +5465,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Seedhollow Guardians II
+    ### Seedhollow Guardians II (1B9DE0FA)
     ```
     [Main Traits]
     * Fatebreaker (33.33%)
@@ -5108,7 +5500,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Seedhollow Guardians III
+    ### Seedhollow Guardians III (A4F63A8F)
     ```
     [Main Traits]
     * Fatebreaker (33.33%)
@@ -5143,7 +5535,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Sword Veil Fellowship I
+    ### Sword Veil Fellowship I (58AA9CAD)
     ```
     [Main Traits]
     * Celestial Incendo (33.33%)
@@ -5178,7 +5570,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Sword Veil Fellowship II
+    ### Sword Veil Fellowship II (42465367)
     ```
     [Main Traits]
     * Celestial Incendo (33.33%)
@@ -5213,7 +5605,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Sword Veil Fellowship III
+    ### Sword Veil Fellowship III (730395DC)
     ```
     [Main Traits]
     * Celestial Incendo (33.33%)
@@ -5248,7 +5640,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Mellose Clan I
+    ### Mellose Clan I (DA0B6092)
     ```
     [Main Traits]
     * Aegis (33.33%)
@@ -5283,7 +5675,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Mellose Clan II
+    ### Mellose Clan II (36CB5052)
     ```
     [Main Traits]
     * Aegis (33.33%)
@@ -5318,7 +5710,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Mellose Clan III
+    ### Mellose Clan III (6368A53D)
     ```
     [Main Traits]
     * Aegis (33.33%)
@@ -5353,7 +5745,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Crew Alliance Rafale I
+    ### Crew Alliance Rafale I (A0C96959)
     ```
     [Main Traits]
     * Celestial Ventus (33.33%)
@@ -5388,7 +5780,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Crew Alliance Rafale II
+    ### Crew Alliance Rafale II (513D05CC)
     ```
     [Main Traits]
     * Celestial Ventus (33.33%)
@@ -5423,7 +5815,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Crew Alliance Rafale III
+    ### Crew Alliance Rafale III (109E2271)
     ```
     [Main Traits]
     * Celestial Ventus (33.33%)
@@ -5458,7 +5850,7 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Referee
+    ### Referee (E6EBB6FA)
     ```
     [Main Traits]
     * Alpha (33.33%)
@@ -5493,7 +5885,42 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Wheel of Fate I
+    ### Referee (2CAC4E75)
+    ```
+    [Main Traits]
+    * Alpha (33.33%)
+      - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
+    * Beta (33.33%)
+      - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
+    * Gamma (33.33%)
+      - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Wheel of Fate I (7E853E16)
     ```
     [Main Traits]
     * Supplementary DMG (33.33%)
@@ -5528,7 +5955,7 @@ This page documents all the available traits and their chances on summons.
       - +5% (33.30%) / +10% (33.30%) / +15% (33.40%)
     ```
 
-    ### Wheel of Fate II
+    ### Wheel of Fate II (E24B4807)
     ```
     [Main Traits]
     * Supplementary DMG (33.33%)
@@ -5563,7 +5990,7 @@ This page documents all the available traits and their chances on summons.
       - +20% (33.30%) / +25% (33.30%) / +30% (33.40%)
     ```
 
-    ### Wheel of Fate III
+    ### Wheel of Fate III (47E2AE71)
     ```
     [Main Traits]
     * Auto Potion Lv15 (8.00%)
@@ -5599,7 +6026,43 @@ This page documents all the available traits and their chances on summons.
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
     ```
 
-    ### Cat
+    ### Wheel of Fate III (6AA2D611)
+    ```
+    [Main Traits]
+    * Auto Potion Lv15 (8.00%)
+    * Supplementary DMG (30.67%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Quick Charge (30.67%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+    * Precise Wrath (30.67%)
+      - Lv11 (23.91%) / Lv12 (22.83%) / Lv13 (21.74%) / Lv14 (20.65%) / Lv15 (10.87%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
+    ```
+
+    ### Cat (1AB77FDF)
     ```
     [Main Traits]
     * Nimble Onslaught (33.33%)
@@ -5632,4 +6095,39 @@ This page documents all the available traits and their chances on summons.
       - +1400 (25.00%) / +1600 (25.00%) / +1800 (25.00%) / +2000 (25.00%)
     * Healing Cap Up (9.09%)
       - +35% (25.00%) / +40% (25.00%) / +45% (25.00%) / +50% (25.00%)
+    ```
+
+    ### Cat (D62E130B)
+    ```
+    [Main Traits]
+    * Nimble Onslaught (33.33%)
+      - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
+    * Nimble Defense (33.33%)
+      - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
+    * Dodge Payback (33.33%)
+      - Lv11 (22.00%) / Lv12 (21.00%) / Lv13 (20.00%) / Lv14 (19.00%) / Lv15 (18.00%)
+
+    [Equip Bonuses]
+    * 1C02614A (9.09%)
+      - +3000% (50.00%) / +3500% (30.00%) / +4000% (20.00%)
+    * FE898CD5 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 60684F1B (9.09%)
+      - +20% (50.00%) / +21% (30.00%) / +22% (20.00%)
+    * 31AE119A (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 61D46BE4 (9.09%)
+      - +30% (50.00%) / +35% (30.00%) / +40% (20.00%)
+    * 6851EBAE (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 36A671FF (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * D59642C4 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 9EEADC57 (9.09%)
+      - +100% (50.00%) / +110% (30.00%) / +120% (20.00%)
+    * 2C0785CC (9.09%)
+      - +5000% (50.00%) / +5500% (30.00%) / +6000% (20.00%)
+    * 61D16DE9 (9.09%)
+      - +75% (50.00%) / +80% (30.00%) / +85% (20.00%)
     ```
